@@ -7,7 +7,7 @@ I'm a final-year Computer Engineering student at TIET (Patiala), based in India,
 
 <hr />
 
-## Currently exploring
+Currently exploring:
 
 * Better evaluation for RAG (groundedness, consistency, failure modes)
 * Multimodal assistants (vision + text) for real workflows
