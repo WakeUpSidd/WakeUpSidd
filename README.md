@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hey, I'm Siddhant 👋
 
-<!--
-**WakeUpSidd/WakeUpSidd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a final-year Computer Engineering student at TIET (Patiala), based in India, building AI and ML systems.
 
-Here are some ideas to get you started:
+* ✉️ Mostly using my free time to ship side projects and research prototypes.
+* 🧠 Into LLMs, RAG, time-series forecasting, and multimodal ML.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<hr />
+
+## Currently exploring
+
+* Better evaluation for RAG (groundedness, consistency, failure modes)
+* Multimodal assistants (vision + text) for real workflows
+* RL experiments in PyTorch
