@@ -1,14 +1,15 @@
 # Hey, I'm Siddhant 👋
 
-I'm a final-year Computer Engineering student at TIET (Patiala), based in India, building AI and ML systems.
+I'm a Data Scientist at Brahma AI, building AI systems and working on applied machine learning research.
 
-* ✉️ Mostly using my free time to ship side projects and research prototypes.
-* 🧠 Into LLMs, RAG, time-series forecasting, and multimodal ML.
+* 🔬 Research interests in LLMs, time-series forecasting, and representation learning.
+* 🛠️ Building production AI systems, experimenting with models, and shipping side projects.
+* 🧠 Interested in LLMs, time-series forecasting, multimodal learning, and intelligent agents.
 
 <hr />
 
 Currently exploring:
 
-* Better evaluation for RAG (groundedness, consistency, failure modes)
-* Multimodal assistants (vision + text) for real workflows
-* RL experiments in PyTorch
+* Small language models and task-specific fine-tuning
+* Agentic RAG, multi-agent orchestration, and automated evaluation
+* Representation learning for structured and temporal data
